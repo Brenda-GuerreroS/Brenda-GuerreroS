@@ -1,5 +1,5 @@
 ## Hi there 👋
-# Hi there! 👋 I'm Brenda Guerrero
+👋 I'm Brenda Guerrero
 
 🎓 Bachelor's Degree in Applied Mathematics and Computer Science (UNAM)
 
